@@ -1,6 +1,6 @@
 # EVNX Foundation plugin for Claude
 
-Lets Claude read and make changes to your [EVNX Foundation](https://foundation.evnx.community) communities and Spaces — tasks, milestones, sprints, approvals, knowledge base pages, members and people — through your own personal API token.
+Lets Claude read and make changes to your [EVNX Foundation](https://foundation.evnx.community) organizations and Spaces — tasks, milestones, sprints, approvals, knowledge base pages, members and people — through your own personal API token.
 
 ## Install
 
@@ -15,8 +15,10 @@ The plugin's MCP server is a small proxy hosted by EVNX (`mcp.foundation.evnx.co
 - **Milestones & sprints**: list, create, and update milestones (an approval may be required before one counts "done", same as the web app) and sprints.
 - **Approvals**: read a Space's approval requests, or the signed-in person's own (requested, or waiting on them to decide).
 - **Files**: read a picture, PDF or video attached to a task, comment or knowledge base page; upload one to attach to a Space's task or comment.
-- **Knowledge base**: list a community's page tree, read a page, create a top-level page, replace a page's plain-text body.
-- **Communities & people**: list your communities, a community's members, and search the people directory.
+- **Knowledge base**: list an organization's page tree, read a page, create a top-level page, replace a page's plain-text body.
+- **Organizations & people**: list your organizations, an organization's members, and search the people directory.
+
+Full reference (every tool, skill and REST endpoint, plus setup for other AI agents): https://foundation.evnx.community/developers
 
 See `skills/` for the exact tool contracts and gotchas, and the two workflow skills (`foundation-my-tasks-triage`, `foundation-space-weekly-digest`) for ready-made "triage my tasks" / "summarize this week" flows.
 
